@@ -12,7 +12,7 @@ public class PriceCalculatorTest {
         PriceCalculator calculator =
                 new PriceCalculator(new NoDiscount());
 
-        assertEquals(100.0, calculator.calculate(100.0), 0.001);
+        assertEquals(100.0, calculator.calculate(100.0));
     }
 
     @Test
@@ -20,7 +20,7 @@ public class PriceCalculatorTest {
         PriceCalculator calculator =
                 new PriceCalculator(new PercentDiscount(20));
 
-        assertEquals(80.0, calculator.calculate(100.0), 0.001);
+        assertEquals(80.0, calculator.calculate(100.0));
     }
 
     @Test
@@ -31,7 +31,7 @@ public class PriceCalculatorTest {
         PriceCalculator calculator2 =
                 new PriceCalculator(new PercentDiscount(50));
 
-        assertEquals(100.0, calculator1.calculate(100.0), 0.001);
-        assertEquals(50.0, calculator2.calculate(100.0), 0.001);
+        assertEquals(100.0, calculator1.calculate(100.0));
+        assertEquals(50.0, calculator2.calculate(100.0));
     }
 }

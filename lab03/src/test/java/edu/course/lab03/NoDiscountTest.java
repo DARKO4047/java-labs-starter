@@ -11,13 +11,13 @@ public class NoDiscountTest {
     public void testNoDiscount() {
         NoDiscount discount = new NoDiscount();
 
-        assertEquals(100.0, discount.apply(100.0), 0.001);
+        assertEquals(100.0, discount.apply(100.0));
     }
 
     @Test
     public void testNoDiscountWithZeroPrice() {
         NoDiscount discount = new NoDiscount();
 
-        assertEquals(0.0, discount.apply(0.0), 0.001);
+        assertEquals(0.0, discount.apply(0.0));
     }
 }
