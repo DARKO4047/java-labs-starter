@@ -24,7 +24,7 @@ public final class Book {
         if (obj == null){
             return false;
         }
-        if (!(obj instanceof Book)){
+        if (!(obj instanceof Book)==true){
             return false;
         }
         Book otherBook = (Book) obj;
@@ -40,7 +40,7 @@ public final class Book {
     }
     @Override
     public int hashCode(){
-        return Objects.hash(isbn);
+        return isbn.hashCode();
 
     }
     public String getIsbn() {

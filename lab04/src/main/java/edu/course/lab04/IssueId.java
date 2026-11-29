@@ -40,7 +40,7 @@ public class IssueId {
     }
     @Override
     public int hashCode(){
-        return Objects.hash(projectCode, number);
+        return Objects.hash(projectCode,number);
     }
 
     public String getProjectCode(){
