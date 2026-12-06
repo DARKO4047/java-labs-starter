@@ -149,7 +149,7 @@ public class TaskFileLoaderTest {
 
         ValidationError error = result.getValidationErrorList().get(0);
 
-        assertEquals("columns", error.getField());
+        assertEquals("поля", error.getField());
         assertEquals(2, error.getLineNumber());
     }
 
