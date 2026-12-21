@@ -1,5 +1,5 @@
 package edu.course.lab04;
-import java.util.Objects;
+
 public final class Book {
     private final String isbn;
     private final String title;
@@ -24,7 +24,7 @@ public final class Book {
         if (obj == null){
             return false;
         }
-        if (!(obj instanceof Book)==true){
+        if (!(obj instanceof Book)){
             return false;
         }
         Book otherBook = (Book) obj;
